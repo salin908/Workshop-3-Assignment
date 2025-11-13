@@ -1,0 +1,14 @@
+C:\Users\sures\Documents\dotnet\Workshop3\bin\Debug\net9.0\Workshop3.exe
+C:\Users\sures\Documents\dotnet\Workshop3\bin\Debug\net9.0\Workshop3.deps.json
+C:\Users\sures\Documents\dotnet\Workshop3\bin\Debug\net9.0\Workshop3.runtimeconfig.json
+C:\Users\sures\Documents\dotnet\Workshop3\bin\Debug\net9.0\Workshop3.dll
+C:\Users\sures\Documents\dotnet\Workshop3\bin\Debug\net9.0\Workshop3.pdb
+C:\Users\sures\Documents\dotnet\Workshop3\obj\Debug\net9.0\Workshop3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sures\Documents\dotnet\Workshop3\obj\Debug\net9.0\Workshop3.AssemblyInfoInputs.cache
+C:\Users\sures\Documents\dotnet\Workshop3\obj\Debug\net9.0\Workshop3.AssemblyInfo.cs
+C:\Users\sures\Documents\dotnet\Workshop3\obj\Debug\net9.0\Workshop3.csproj.CoreCompileInputs.cache
+C:\Users\sures\Documents\dotnet\Workshop3\obj\Debug\net9.0\Workshop3.dll
+C:\Users\sures\Documents\dotnet\Workshop3\obj\Debug\net9.0\refint\Workshop3.dll
+C:\Users\sures\Documents\dotnet\Workshop3\obj\Debug\net9.0\Workshop3.pdb
+C:\Users\sures\Documents\dotnet\Workshop3\obj\Debug\net9.0\Workshop3.genruntimeconfig.cache
+C:\Users\sures\Documents\dotnet\Workshop3\obj\Debug\net9.0\ref\Workshop3.dll
